@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+model/
+ml_testing_report.json
+ml_monitoring_report.json
+ml_monitoring_dashboard.png
+evidently_drift_report.html
